@@ -875,6 +875,24 @@ Anonymous Function via Lambda
   (hash_command
     (fun (parameters (identifier)) (identifier))))
 
+==================================================
+Anonymous Function via Lambda with Type Ascription
+==================================================
+
+#check fun x : Nat => x + 1
+
+---
+
+(module
+  (hash_command
+    (fun
+      (parameters
+        name: (identifier)
+        type: (identifier))
+      (binary_expression
+        (identifier)
+        (number)))))
+
 ==========================================
 Anonymous Function With Destructuring Bind
 ==========================================

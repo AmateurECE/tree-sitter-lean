@@ -73,6 +73,7 @@ module.exports = grammar({
       repeat1(
         choice(
           field('name', $.identifier),
+          seq(field('name', $.identifier), ':', field('type', $._expression)),
           $.hole,
           $._bracketed_binder,
           $.anonymous_constructor,
